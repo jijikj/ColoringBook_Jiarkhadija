@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-marquee: marquee 25s linear infinite;
+  --animate-revealReverse: revealReverse 12s linear infinite;
+}
+
+/* Carrousel classique : de Droite à Gauche */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Aperçu des pages intérieures au survol : de Gauche à Droite (Left to Right) */
+@keyframes revealReverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}
+
+/* Effet visuel flouté élégant sur les bords */
+.mask-gradient {
+  -webkit-mask-image: linear-gradient(to right, transparent, white 15%, white 85%, transparent);
+  mask-image: linear-gradient(to right, transparent, white 15%, white 85%, transparent);
+}
